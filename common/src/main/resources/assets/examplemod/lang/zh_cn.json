@@ -1,0 +1,11 @@
+{
+  "key.category.audioplayer": "音频播放器",
+  "key.audioplayer.open_ui": "打开音频播放器界面",
+  "gui.audioplayer.title": "音频与视频播放器",
+  "gui.audioplayer.select_file": "选择本地文件",
+  "gui.audioplayer.refresh": "刷新列表",
+  "gui.audioplayer.url_prompt": "在此输入网络音频/视频链接...",
+  "gui.audioplayer.play": "播放",
+  "gui.audioplayer.pause": "暂停",
+  "gui.audioplayer.resume": "继续"
+}

@@ -1,0 +1,11 @@
+{
+  "key.category.audioplayer": "Audio Player",
+  "key.audioplayer.open_ui": "Open Audio Player UI",
+  "gui.audioplayer.title": "Audio & Video Player",
+  "gui.audioplayer.select_file": "Select Local File",
+  "gui.audioplayer.refresh": "Refresh List",
+  "gui.audioplayer.url_prompt": "Enter web audio/video URL here...",
+  "gui.audioplayer.play": "Play",
+  "gui.audioplayer.pause": "Pause",
+  "gui.audioplayer.resume": "Resume"
+}

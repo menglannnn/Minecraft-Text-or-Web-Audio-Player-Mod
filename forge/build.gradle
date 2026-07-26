@@ -47,6 +47,8 @@ sourceSets.main.resources.srcDir 'src/generated/resources'
 
 dependencies {
     implementation project(":common")
+    implementation 'javazoom:jlayer:1.0.1'
+    jarJar(group: 'javazoom', name: 'jlayer', version: '[1.0.1,)')
     annotationProcessor("org.spongepowered:mixin:0.8.5-SNAPSHOT:processor")
 }
 
