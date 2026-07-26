@@ -40,15 +40,15 @@
       "projectName": "forge",
       "mainClass": "net.neoforged.devlaunch.Main",
       "args": [
-        "@C:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-1.20.1-MultiLoader-Template\\forge\\build\\moddev\\clientRunProgramArgs.txt"
+        "@C:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-Text-or-Web-Audio-Player-Mod\\forge\\build\\moddev\\clientRunProgramArgs.txt"
       ],
       "vmArgs": [
-        "@C:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-1.20.1-MultiLoader-Template\\forge\\build\\moddev\\clientRunVmArgs.txt",
-        "-Dfml.modFolders\u003dexamplemod%%C:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-1.20.1-MultiLoader-Template\\forge\\bin\\main"
+        "@C:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-Text-or-Web-Audio-Player-Mod\\forge\\build\\moddev\\clientRunVmArgs.txt",
+        "-Dfml.modFolders\u003dexamplemod%%C:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-Text-or-Web-Audio-Player-Mod\\forge\\bin\\main"
       ],
       "cwd": "${workspaceFolder}\\forge\\run",
       "env": {
-        "MOD_CLASSES": "examplemod%%C:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-1.20.1-MultiLoader-Template\\forge\\bin\\main"
+        "MOD_CLASSES": "examplemod%%C:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-Text-or-Web-Audio-Player-Mod\\forge\\bin\\main"
       },
       "console": "internalConsole",
       "shortenCommandLine": "none"
@@ -64,15 +64,15 @@
       "projectName": "forge",
       "mainClass": "net.neoforged.devlaunch.Main",
       "args": [
-        "@C:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-1.20.1-MultiLoader-Template\\forge\\build\\moddev\\dataRunProgramArgs.txt"
+        "@C:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-Text-or-Web-Audio-Player-Mod\\forge\\build\\moddev\\dataRunProgramArgs.txt"
       ],
       "vmArgs": [
-        "@C:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-1.20.1-MultiLoader-Template\\forge\\build\\moddev\\dataRunVmArgs.txt",
-        "-Dfml.modFolders\u003dexamplemod%%C:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-1.20.1-MultiLoader-Template\\forge\\bin\\main"
+        "@C:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-Text-or-Web-Audio-Player-Mod\\forge\\build\\moddev\\dataRunVmArgs.txt",
+        "-Dfml.modFolders\u003dexamplemod%%C:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-Text-or-Web-Audio-Player-Mod\\forge\\bin\\main"
       ],
       "cwd": "${workspaceFolder}\\forge\\run",
       "env": {
-        "MOD_CLASSES": "examplemod%%C:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-1.20.1-MultiLoader-Template\\forge\\bin\\main"
+        "MOD_CLASSES": "examplemod%%C:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-Text-or-Web-Audio-Player-Mod\\forge\\bin\\main"
       },
       "console": "internalConsole",
       "shortenCommandLine": "none"
@@ -88,15 +88,15 @@
       "projectName": "forge",
       "mainClass": "net.neoforged.devlaunch.Main",
       "args": [
-        "@C:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-1.20.1-MultiLoader-Template\\forge\\build\\moddev\\serverRunProgramArgs.txt"
+        "@C:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-Text-or-Web-Audio-Player-Mod\\forge\\build\\moddev\\serverRunProgramArgs.txt"
       ],
       "vmArgs": [
-        "@C:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-1.20.1-MultiLoader-Template\\forge\\build\\moddev\\serverRunVmArgs.txt",
-        "-Dfml.modFolders\u003dexamplemod%%C:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-1.20.1-MultiLoader-Template\\forge\\bin\\main"
+        "@C:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-Text-or-Web-Audio-Player-Mod\\forge\\build\\moddev\\serverRunVmArgs.txt",
+        "-Dfml.modFolders\u003dexamplemod%%C:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-Text-or-Web-Audio-Player-Mod\\forge\\bin\\main"
       ],
       "cwd": "${workspaceFolder}\\forge\\run",
       "env": {
-        "MOD_CLASSES": "examplemod%%C:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-1.20.1-MultiLoader-Template\\forge\\bin\\main"
+        "MOD_CLASSES": "examplemod%%C:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-Text-or-Web-Audio-Player-Mod\\forge\\bin\\main"
       },
       "console": "internalConsole",
       "shortenCommandLine": "none"
