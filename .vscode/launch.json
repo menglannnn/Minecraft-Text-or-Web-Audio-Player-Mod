@@ -1,0 +1,105 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Fabric Client (:fabric)",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/run",
+      "console": "integratedTerminal",
+      "stopOnEntry": false,
+      "mainClass": "net.fabricmc.devlaunchinjector.Main",
+      "vmArgs": "-Dfabric.dli.config\u003dC:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-1.20.1-MultiLoader-Template\\fabric\\.gradle\\loom-cache\\launch.cfg -Dfabric.dli.env\u003dclient -Dfabric.dli.main\u003dnet.fabricmc.loader.impl.launch.knot.KnotClient",
+      "args": "",
+      "env": {},
+      "projectName": "fabric",
+      "runDir": "C:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-1.20.1-MultiLoader-Template\\fabric\\run"
+    },
+    {
+      "type": "java",
+      "name": "Fabric Server (:fabric)",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/run",
+      "console": "integratedTerminal",
+      "stopOnEntry": false,
+      "mainClass": "net.fabricmc.devlaunchinjector.Main",
+      "vmArgs": "-Dfabric.dli.config\u003dC:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-1.20.1-MultiLoader-Template\\fabric\\.gradle\\loom-cache\\launch.cfg -Dfabric.dli.env\u003dserver -Dfabric.dli.main\u003dnet.fabricmc.loader.impl.launch.knot.KnotServer",
+      "args": "nogui nogui",
+      "env": {},
+      "projectName": "fabric",
+      "runDir": "C:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-1.20.1-MultiLoader-Template\\fabric\\run"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "forge - Client",
+      "presentation": {
+        "group": "Mod Development - forge",
+        "order": 0
+      },
+      "projectName": "forge",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@C:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-1.20.1-MultiLoader-Template\\forge\\build\\moddev\\clientRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@C:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-1.20.1-MultiLoader-Template\\forge\\build\\moddev\\clientRunVmArgs.txt",
+        "-Dfml.modFolders\u003dexamplemod%%C:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-1.20.1-MultiLoader-Template\\forge\\bin\\main"
+      ],
+      "cwd": "${workspaceFolder}\\forge\\run",
+      "env": {
+        "MOD_CLASSES": "examplemod%%C:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-1.20.1-MultiLoader-Template\\forge\\bin\\main"
+      },
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "forge - Data",
+      "presentation": {
+        "group": "Mod Development - forge",
+        "order": 1
+      },
+      "projectName": "forge",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@C:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-1.20.1-MultiLoader-Template\\forge\\build\\moddev\\dataRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@C:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-1.20.1-MultiLoader-Template\\forge\\build\\moddev\\dataRunVmArgs.txt",
+        "-Dfml.modFolders\u003dexamplemod%%C:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-1.20.1-MultiLoader-Template\\forge\\bin\\main"
+      ],
+      "cwd": "${workspaceFolder}\\forge\\run",
+      "env": {
+        "MOD_CLASSES": "examplemod%%C:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-1.20.1-MultiLoader-Template\\forge\\bin\\main"
+      },
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "forge - Server",
+      "presentation": {
+        "group": "Mod Development - forge",
+        "order": 2
+      },
+      "projectName": "forge",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@C:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-1.20.1-MultiLoader-Template\\forge\\build\\moddev\\serverRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@C:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-1.20.1-MultiLoader-Template\\forge\\build\\moddev\\serverRunVmArgs.txt",
+        "-Dfml.modFolders\u003dexamplemod%%C:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-1.20.1-MultiLoader-Template\\forge\\bin\\main"
+      ],
+      "cwd": "${workspaceFolder}\\forge\\run",
+      "env": {
+        "MOD_CLASSES": "examplemod%%C:\\Users\\menglannnn\\Desktop\\音乐播放\\Minecraft-1.20.1-MultiLoader-Template\\forge\\bin\\main"
+      },
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    }
+  ]
+}

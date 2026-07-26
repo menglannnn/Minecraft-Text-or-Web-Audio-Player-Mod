@@ -1,5 +1,7 @@
 pluginManagement {
     repositories {
+        maven { url = 'https://maven.aliyun.com/repository/public/' }
+        maven { url = 'https://bmclapi2.bangbang93.com/maven/' }
         gradlePluginPortal()
         maven {
             name = 'Forge'
@@ -18,6 +20,15 @@ pluginManagement {
 
 plugins {
     id 'org.gradle.toolchains.foojay-resolver-convention' version '0.8.0'
+}
+
+dependencyResolutionManagement {
+    repositories {
+        maven { url = 'https://maven.fabricmc.net/' }
+        maven { url = 'https://maven.aliyun.com/repository/public/' }
+        maven { url = 'https://bmclapi2.bangbang93.com/maven/' }
+        mavenCentral()
+    }
 }
 
 // This should match the folder name of the project, or else IDEA may complain (see https://youtrack.jetbrains.com/issue/IDEA-317606)
