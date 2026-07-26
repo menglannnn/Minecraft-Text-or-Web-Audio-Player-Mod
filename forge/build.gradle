@@ -45,10 +45,22 @@ legacyForge {
 
 sourceSets.main.resources.srcDir 'src/generated/resources'
 
+repositories {
+    maven {
+        name = "WaterMedia"
+        url = "https://maven.watermedia.org/releases"
+    }
+    maven {
+        name = "JitPack"
+        url = "https://jitpack.io"
+    }
+}
+
 dependencies {
     implementation project(":common")
     implementation 'javazoom:jlayer:1.0.1'
     jarJar(group: 'javazoom', name: 'jlayer', version: '[1.0.1,)')
+    implementation fileTree(dir: 'libs', include: ['*.jar'])
     annotationProcessor("org.spongepowered:mixin:0.8.5-SNAPSHOT:processor")
 }
 
